@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Los vídeos que genere cada uno con --video; ramo.mp4 es el de muestra
+*.mp4
+!ramo.mp4
