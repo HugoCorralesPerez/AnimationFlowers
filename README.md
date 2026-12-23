@@ -66,3 +66,7 @@ python3 ramo.py --texto "Para Lucía ❤️" --video lucia.mp4
 Varios procesos calculan los fotogramas por adelantado mientras otro los enseña a 30 por segundo.
 
 La rosa parte de la ecuación de Paul Nylander.
+
+## Licencia
+
+[MIT](LICENSE): puedes usarlo, modificarlo y compartirlo conservando el aviso de autoría.
